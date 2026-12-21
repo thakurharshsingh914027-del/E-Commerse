@@ -239,7 +239,7 @@ const AdminUsers = () => {
                               disabled={isLoading}
                               title={isApproved ? "Revoke Approval" : "Approve Vendor"}
                               style={{ 
-                                border: 'none', background: isApproved ? '#fff5f5' : '#f0fff4', 
+                                background: isApproved ? '#fff5f5' : '#f0fff4', 
                                 color: isApproved ? '#ff7675' : '#2ecc71', padding: '8px', borderRadius: '8px', cursor: 'pointer',
                                 border: `1px solid ${isApproved ? '#ff7675' : '#2ecc71'}`
                               }}
@@ -251,7 +251,7 @@ const AdminUsers = () => {
                             onClick={() => handleDelete(user._id)}
                             disabled={isLoading || role === 'admin'}
                             title="Delete User"
-                            style={{ border: 'none', background: '#fff5f5', color: '#ff7675', padding: '8px', borderRadius: '8px', cursor: role === 'admin' ? 'not-allowed' : 'pointer', border: '1px solid #ff7675', opacity: role === 'admin' ? 0.4 : 1 }}
+                            style={{ background: '#fff5f5', color: '#ff7675', padding: '8px', borderRadius: '8px', cursor: role === 'admin' ? 'not-allowed' : 'pointer', border: '1px solid #ff7675', opacity: role === 'admin' ? 0.4 : 1 }}
                           >
                             <HiTrash />
                           </button>
